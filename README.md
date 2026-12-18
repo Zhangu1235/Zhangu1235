@@ -131,8 +131,20 @@ Always experimenting with new ideas and building meaningful digital experiences.
 
 ---
 
+05 / CONTRIBUTION JOURNEY
 
-## 05 / CURRENTLY EXPLORING
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Zhangu1235&bg_color=ffffff&color=111827&line=6b7280&point=111827&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" alt="Contribution activity graph"/>
+
+🐍 Watch my contributions come alive!
+
+<img src="https://raw.githubusercontent.com/Zhangu1235/Zhangu1235/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake"/>
+
+</div>
+
+
+## 06 / CURRENTLY EXPLORING
 
 ```text
 ╭──────────────────────────────────────────╮
@@ -150,7 +162,7 @@ Always experimenting with new ideas and building meaningful digital experiences.
 
 ---
 
-## 06 / LET'S CONNECT
+## 07 / LET'S CONNECT
 
 <div align="center">
 
