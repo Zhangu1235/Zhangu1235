@@ -130,21 +130,25 @@ Always experimenting with new ideas and building meaningful digital experiences.
 </div>
 
 ---
-
-05 / CONTRIBUTION JOURNEY
+## 05 / THE DEVELOPER ZONE
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Zhangu1235&bg_color=ffffff&color=111827&line=6b7280&point=111827&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" alt="Contribution activity graph"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="Animated developer coding"/>
 
-🐍 Watch my contributions come alive!
+<br/>
 
-<img src="https://raw.githubusercontent.com/Zhangu1235/Zhangu1235/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2000&pause=600&color=374151&center=true&vCenter=true&width=650&lines=Turning+ideas+into+code...;Debugging+today%2C+innovating+tomorrow.;Building+the+future+with+AI.;One+commit+at+a+time." alt="Developer animation"/>
+
+<br/><br/>
+
+### 🐍 My Contributions in Motion
+
+<img src="https://raw.githubusercontent.com/Zhangu1235/Zhangu1235/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake"/>
 
 </div>
 
-
-## 06 / CURRENTLY EXPLORING
+## 06/ CURRENTLY EXPLORING
 
 ```text
 ╭──────────────────────────────────────────╮
